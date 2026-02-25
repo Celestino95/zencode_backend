@@ -1,0 +1,55 @@
+# Zencode Backend API
+
+API desenvolvida em Node.js + Express para gerenciamento de candidatos.
+
+##  Tecnologias Utilizadas
+
+- Node.js
+- Express
+- Cors
+- Helmet
+- Dotenv
+
+##  Estrutura do Projeto
+
+src/
+ ├── controllers/
+ ├── routes/
+ ├── services/
+ ├── middlewares/
+ ├── app.js
+server.js
+
+##  Rotas Disponíveis
+
+### GET /api/candidates
+Lista todos os candidatos cadastrados.
+
+### POST /api/candidates
+Cria um novo candidato.
+
+Body esperado:
+{
+  "name": "Nome",
+  "email": "email@email.com",
+  "phone": "99999999",
+  "position": "Cargo"
+}
+
+##  Como rodar localmente
+
+1. Instalar dependências:
+npm install
+
+2. Criar arquivo .env:
+PORT=5000
+
+3. Rodar projeto:
+npm run dev
+
+Servidor rodará em:
+http://localhost:5000
+
+##  Deploy
+Deploy realizado no Render:
+[COLOCAR_LINK_DO_RENDER_AQUI]
